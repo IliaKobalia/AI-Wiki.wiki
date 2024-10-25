@@ -22,4 +22,8 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
 ### AI Video Playlists  
 A curated selection of videos for in-depth exploration of AI-related topics.
 
+- **IBM “AI Fundamentals”**: [Watch here](https://www.youtube.com/playlist?list=PLOspHqNVtKADfxkuDuHduUkDExBpEt3DF)  
+- **IBM “How LLM works”**: [Watch here](https://www.youtube.com/playlist?list=PLOspHqNVtKAAsiohuZj1Bt4XpA3_bkS3c)
+
+
 ---
