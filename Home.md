@@ -8,7 +8,7 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
 2. [ML, DL, and Fundamental Models](ml-dl-and-fundamental-models)
 3. [Neural Networks](neural-networks)
 4. [Word Vectorization and Word Embeddings in AI](word-vectorization-and-word-embeddings-in-ai)
-5. [LLM (Large Language Models)](llm-large-language-models)
+5. [LLM (Large Language Models)](LLM)
 6. [LLM Tuning](llm-tuning)
 7. [LLM Hallucinations](LLM-Hallucinations)
 8. [LLM Security](llm-security)
