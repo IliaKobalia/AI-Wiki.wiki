@@ -7,7 +7,7 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
 3. [Neural Networks](Neural-networks)
 4. [Word Vectorization and Word Embeddings in AI](Word-vectorization)
 5. [Maching learning and Deep learning](ML-and-DL)
-   - [Dataset Preparation](Dataset-preparation)
+   - [Dataset](Dataset)
    - [ML (Machine Learning)](Machine-learning)
    - [DL (Deep Learning)](Deep-learning)
 6. [Natural Language Processing (NLP)](NLP)
