@@ -1,7 +1,7 @@
 Welcome to the AI Wiki! This space is dedicated to providing key topics and materials that cover various aspects of Artificial Intelligence (AI).
 
 ### Table of Contents
-1. [Understanding Artificial Intelligence (AI)][AI]
+1. [Understanding Artificial Intelligence (AI)](AI)
 2. [Levels of Artificial Intelligence: Narrow AI, AGI, and Super AI](Levels-of-AI)
 3. [ML, DL, and Fundamental Models](ML-DL-and-Fundamental-models)
 4. [Word Vectorization and Word Embeddings in AI](Word-vectorization)
