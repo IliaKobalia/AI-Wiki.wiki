@@ -4,12 +4,22 @@
 
 ### Advantages:
 - Simplicity and low data requirements.
+- Easier to interpret and explain models.
+- Faster training times for smaller datasets.
 
 ### Disadvantages:
-- Limited ability to process complex patterns and the need for manual feature selection.
+- Limited ability to process complex patterns.
+- The need for manual feature selection, which can be time-consuming and requires domain knowledge.
+- May not generalize well to unseen data if the feature set is not comprehensive.
 
 ### Example:
 - Using linear regression to predict housing prices based on area, number of rooms, and location.
+
+### When to Use ML:
+- **Limited Data**: If you have a small to moderate amount of structured data, ML can perform well without the need for extensive resources.
+- **Structured Data**: If your data is well-structured (e.g., numerical or categorical features), traditional ML methods can be effective.
+- **Interpretability**: If you need a model that is easy to understand and explain to stakeholders, simpler algorithms like decision trees or linear regression may be more suitable.
+- **Quick Prototyping**: When you need to develop a model quickly for initial insights or rapid deployment, ML can provide results faster.
 
 ---
 
@@ -19,15 +29,37 @@
 
 ### Advantages:
 - Automatic feature extraction and high accuracy.
+- Ability to handle high-dimensional data and complex patterns.
+- State-of-the-art performance in various applications, such as image and speech recognition.
 
 ### Disadvantages:
 - High data and computational resource requirements.
+- Longer training times, especially for large datasets and complex models.
+- Models can be less interpretable, making it harder to understand their decision-making process.
 
 ### Example:
 - Using convolutional neural networks for facial recognition in photographs.
+
+### When to Use DL:
+- **Large Datasets**: When you have access to large volumes of data (hundreds of thousands or millions of samples), deep learning can leverage this data to uncover complex patterns.
+- **Complex Data Structures**: If you're dealing with unstructured data (e.g., images, audio, or text) where manual feature extraction is impractical, DL excels in automatically learning representations.
+- **High Accuracy Requirements**: For tasks that require high accuracy, such as medical image analysis or autonomous driving, DL can provide superior performance.
+- **Advanced Applications**: When developing applications that involve complex tasks like image generation or natural language understanding, deep learning can outperform traditional methods.
 
 ---
 
 ## Interaction of Approaches
 
 Both machine learning and deep learning serve as powerful tools for creating AI systems, enabling models to process information, learn from data, and make decisions. Deep learning techniques can enhance traditional machine learning methods, resulting in more robust and efficient AI solutions.
+
+### Summary of When to Choose ML vs. DL:
+
+- **Choose ML** when you have:
+  - Limited or structured data.
+  - A need for model interpretability.
+  - Shorter development times for simpler applications.
+
+- **Choose DL** when you have:
+  - Large volumes of unstructured data.
+  - Complex data types requiring advanced processing.
+  - High accuracy demands and the computational resources to support deep learning models.
