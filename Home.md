@@ -1,18 +1,5 @@
 Welcome to the AI Wiki! This space is dedicated to providing key topics and materials that cover various aspects of Artificial Intelligence (AI).
 
-### Table of Contents
-1. [Understanding Artificial Intelligence (AI)](AI)
-2. [Levels of Artificial Intelligence: Narrow AI, AGI, and Super AI](Levels-of-AI)
-3. [ML, DL, and Fundamental Models](ML-DL-and-Fundamental-models)
-4. [Dataset Preparation](Dataset-preparation)
-4. [ML (Machine learning)](Machine-learning)
-4. [DL (Deep learning)](Deep-learning)
-6. [Neural Networks](Neural-networks)
-5. [Word Vectorization and Word Embeddings in AI](Word-vectorization)
-7. [NLP (Natural Language Processing)](NLP)
-8. [LLM (Large Language Models)](LLM)
-9. [LLM Tuning](llm-tuning)
-10. [LLM Hallucinations](LLM-Hallucinations)
 
 ### Table of Contents
 1. [Understanding Artificial Intelligence (AI)](AI)
