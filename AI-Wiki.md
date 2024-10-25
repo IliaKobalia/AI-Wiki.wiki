@@ -1,5 +1,3 @@
-# AI Wiki
-
 ## Introduction  
 Welcome to the AI Wiki! This space is dedicated to providing key topics and materials that cover various aspects of Artificial Intelligence (AI), Machine Learning (ML), Deep Learning (DL), and Large Language Models (LLM). Each topic includes a brief description and links to detailed articles.
 
