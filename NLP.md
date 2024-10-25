@@ -14,7 +14,7 @@ Natural Language Processing (NLP) is a field of artificial intelligence that foc
    - **Semantic Analysis**: Determining the meaning of words in context. Techniques like [Word Vectorization and Word Embeddings in AI](Word-vectorization) help capture relationships between words by converting them into numerical forms.
 
 3. **Models and Algorithms**:
-   - **Machine Learning Models**: NLP relies on machine learning models to perform tasks like sentiment analysis and intent recognition. For more details, see [ML, DL, and Fundamental Models](ML-DL-and-Fundamental-models).
+   - **Machine Learning Models**: NLP relies on [machine learning models](ML-DL-and-Fundamental-models#1-ml-machine-learning). to perform tasks like sentiment analysis and intent recognition.
    - **Neural Networks**: These models learn patterns in data, making them effective for various NLP tasks. For more on this, refer to the [Neural Networks](Neural-networks) article.
 
 4. **Text Processing and Generation**:
