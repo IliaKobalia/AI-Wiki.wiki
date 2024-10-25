@@ -1,0 +1,5 @@
+Artificial Intelligence (AI) is a field that enables computers to perform tasks that require "intelligent" behavior.
+
+The foundation of AI is **Machine Learning (ML)**, a method that allows systems to learn from data, finding patterns and making predictions without explicit programming. **Deep Learning (DL)**, a subset of ML, utilizes multi-layer neural networks capable of uncovering more complex patterns in large volumes of data. **Neural networks**, in turn, mimic the workings of the human brain, consisting of nodes (neurons) that process and transmit information.
+
+**Natural Language Processing (NLP)** enables systems to interact with humans in natural language. It employs ML and DL techniques, including word vectorization and embeddings, which help convert text into numerical formats for processing by neural networks. **Large Language Models (LLM)** are powerful neural networks trained on vast amounts of text data that can generate text and answer questions.
