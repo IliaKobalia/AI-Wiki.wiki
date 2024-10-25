@@ -1,6 +1,4 @@
-# Approaches to Creating AI
-
-## 1. Machine Learning
+## 1. ML (Machine Learning)
 
 **Description**: Machine Learning is a field of artificial intelligence that uses algorithms to analyze data, identify patterns, and make decisions based on that analysis. Unlike traditional programming, where rules are explicitly defined, in machine learning, systems "learn" from examples. This approach includes various methods, such as linear regression, decision trees, and support vector machines, allowing for the processing of structured data and building models for predictions.
 
@@ -15,7 +13,7 @@
 
 ---
 
-## 2. Deep Learning
+## 2. DL (Deep Learning)
 
 **Description**: Deep Learning is a subset of machine learning that uses multi-layered neural networks to analyze data. These models can automatically extract complex dependencies and structures from large volumes of data, making them particularly effective for processing high-dimensional data such as images, text, and audio. Deep neural networks achieve high accuracy in complex tasks, such as pattern recognition and natural language processing.
 
