@@ -6,7 +6,7 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
 2. [Levels of Artificial Intelligence: Narrow AI, AGI, and Super AI](Levels-of-AI)
 3. [Neural Networks](Neural-networks)
 4. [Word Vectorization and Word Embeddings in AI](Word-vectorization)
-5. [ML, DL, and Fundamental Models](ML-DL-and-Fundamental-models)
+5. [Maching learning and Deep learning](ML-and-DL)
    - [Dataset Preparation](Dataset-preparation)
    - [ML (Machine Learning)](Machine-learning)
    - [DL (Deep Learning)](Deep-learning)
