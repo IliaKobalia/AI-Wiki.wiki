@@ -11,7 +11,6 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
 5. [LLM (Large Language Models)](LLM)
 6. [LLM Tuning](llm-tuning)
 7. [LLM Hallucinations](LLM-Hallucinations)
-8. [LLM Security](LLM-Security)
 
 ---
 
