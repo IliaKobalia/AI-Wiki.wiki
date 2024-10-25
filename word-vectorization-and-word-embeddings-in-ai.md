@@ -1,0 +1,1 @@
+A review of word vectorization methods, such as Word2Vec, GloVe, FastText, and their role in NLP.
