@@ -7,7 +7,7 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
 1. [Levels of Artificial Intelligence: Narrow AI, AGI, and Super AI](Levels-of-AI)
 2. [ML, DL, and Fundamental Models](ML-DL-and-Fundamental-models)
 3. [Neural Networks](Neural-networks)
-4. [Word Vectorization and Word Embeddings in AI](word-vectorization-and-word-embeddings-in-ai)
+4. [Word Vectorization and Word Embeddings in AI](Word-vectorization)
 5. [LLM (Large Language Models)](LLM)
 6. [LLM Tuning](llm-tuning)
 7. [LLM Hallucinations](LLM-Hallucinations)
