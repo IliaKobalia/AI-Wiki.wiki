@@ -1,7 +1,7 @@
 # Hallucinations in LLM Models
 
 ## What are hallucinations?
-Hallucinations are instances when language models (LLMs) generate incorrect or nonexistent information. This occurs due to the nature of [how LLMs operate](LLM): they create syntactically correct sentences based on statistical patterns rather than real facts. Models are trained on large datasets that include both reliable and unreliable information. As a result, when the model generates a response, it may "fill in the gaps" in knowledge based on statistics and patterns, leading to the generation of factually incorrect statements.
+Hallucinations are instances when language models (LLMs) generate incorrect or nonexistent information. This occurs due to the nature of [how LLMs work](LLM#how-llms-work): they create syntactically correct sentences based on statistical patterns rather than real facts. Models are trained on large datasets that include both reliable and unreliable information. As a result, when the model generates a response, it may "fill in the gaps" in knowledge based on statistics and patterns, leading to the generation of factually incorrect statements.
 
 ### Examples of hallucinations include:
 - **Nonexistent facts**: The model may assert that a well-known person did something that never happened.
