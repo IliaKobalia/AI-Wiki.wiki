@@ -9,7 +9,7 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
    - [ML (Machine Learning)](Machine-learning)
    - [DL (Deep Learning)](Deep-learning)
    - [Neural Networks](Neural-networks)
-4. [Word Vectorization and Word Embeddings in AI](Word-vectorization)
+4. [Word Vectorization and Word Embeddings](Word-vectorization)
 5. [Natural Language Processing (NLP)](NLP)
 6. [Large Language Models (LLM)](LLM)
    - [LLM Tuning](llm-tuning)
