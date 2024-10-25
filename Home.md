@@ -11,7 +11,7 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
 5. [LLM (Large Language Models)](LLM)
 6. [LLM Tuning](llm-tuning)
 7. [LLM Hallucinations](LLM-Hallucinations)
-8. [LLM Security](llm-security)
+8. [LLM Security](LLM-Security)
 9. [Types of Machine Learning Tasks](types-of-machine-learning-tasks)
 10. [Types of Learning for Algorithms](types-of-learning-for-algorithms)
 
