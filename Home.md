@@ -17,56 +17,6 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
 
 ---
 
-### 1. Levels of Artificial Intelligence: Narrow AI, AGI, and Super AI  
-An overview of the levels of AI: Narrow AI, AGI (Artificial General Intelligence), and Super AI.
-
----
-
-### 2. ML, DL, and Fundamental Models  
-The basics of Machine Learning (ML), Deep Learning (DL), and their foundational models.
-
----
-
-### 3. Neural Networks  
-An introduction to neural networks, their architectures, and key components.
-
----
-
-### 4. Word Vectorization and Word Embeddings in AI  
-A review of word vectorization methods, such as Word2Vec, GloVe, FastText, and their role in NLP.
-
----
-
-### 5. LLM (Large Language Models)  
-An introduction to Large Language Models: how they work, their applications, and limitations.
-
----
-
-### 6. LLM Tuning  
-How to fine-tune Large Language Models (LLMs) for specific tasks.
-
----
-
-### 7. [TBD] LLM Hallucinations  
-An explanation of the "hallucination" problem in LLMs and ways to minimize it.
-
----
-
-### 8. [TBD] LLM Security  
-Security considerations when working with Large Language Models.
-
----
-
-### 9. [TBD] Types of Machine Learning Tasks (Classification, Regression, Clustering)  
-A description of the main types of machine learning tasks and their practical applications.
-
----
-
-### 10. [TBD] Types of Learning for Algorithms: Supervised, Unsupervised, and Reinforcement Learning  
-An overview of different learning approaches for models.
-
----
-
 ## Additional Materials
 
 ### AI Video Playlists  
