@@ -1,1 +1,0 @@
-A description of the main types of machine learning tasks and their practical applications.
