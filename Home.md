@@ -17,7 +17,7 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
        - [Transformer Neural Network Architecture](Transformer)
        - [RNN (Recurrent Neural Network) Architecture](RNN)
        - [CNN (Convolutional Neural Network) Architecture](CNN)
-5. [Generative Models](GM)
+5. [Generative AI Models](Generative-AI-Models)
    - [Text generation: Large Language Models (LLM)](LLM)
      - [LLM Tuning](llm-tuning)
      - [LLM Hallucinations](LLM-Hallucinations)
