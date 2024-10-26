@@ -17,10 +17,12 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
        - [Transformer Neural Network Architecture](Transformer)
        - [RNN (Recurrent Neural Network) Architecture](RNN)
        - [CNN (Convolutional Neural Network) Architecture](CNN)
-5. [Large Language Models (LLM)](LLM)
-   - [LLM Tuning](llm-tuning)
-   - [LLM Hallucinations](LLM-Hallucinations)
-
+5. [Generative Models](GM)
+   - [Text generation: Large Language Models (LLM)](LLM)
+     - [LLM Tuning](llm-tuning)
+     - [LLM Hallucinations](LLM-Hallucinations)
+   - [Image Generation](Image-Generation)
+   - [Audio and Speech Generation](Audio-Generation)
 
 ---
 
