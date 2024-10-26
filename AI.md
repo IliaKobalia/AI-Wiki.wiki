@@ -1,4 +1,4 @@
-## Artificial Intelligence (AI)
+## What is Artificial Intelligence (AI)?
 
 Artificial Intelligence (AI) is a field that enables computers to perform tasks requiring "intelligent" behavior. At its core lies Machine Learning (ML), a method that allows systems to learn from data by identifying patterns and making predictions without explicit programming.
 
