@@ -18,11 +18,11 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
        - [RNN (Recurrent Neural Network) Architecture](RNN)
        - [CNN (Convolutional Neural Network) Architecture](CNN)
 5. [Generative AI Models](Generative-AI-Models)
-   - [Text generation: Large Language Models (LLM)](LLM)
+   - [Text generation: Large Language Models](LLM)
      - [LLM Tuning](llm-tuning)
      - [LLM Hallucinations](LLM-Hallucinations)
-   - [Image Generation: Generative Adversarial Models (GAM)](Generative-Adversarial-Models)
-   - [Audio and Speech Generation: Generative Audio Models (GAM)](Generative-Audio-Models)
+   - [Image Generation: Generative Adversarial Models](Generative-Adversarial-Models)
+   - [Audio and Speech Generation: Generative Audio Models](Generative-Audio-Models)
 
 ---
 
