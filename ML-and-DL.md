@@ -1,3 +1,8 @@
+# How does AI learn during creation?
+
+Artificial Intelligence (AI) learns during its creation by leveraging two key approaches: Machine Learning (ML) and Deep Learning (DL). These methodologies allow AI systems to analyze data, recognize patterns, and make predictions, ultimately enabling machines to perform tasks that require intelligent behavior. 
+
+
 ## 1. ML (Machine Learning)
 
 **Description**: Machine Learning is a field of artificial intelligence that uses algorithms to analyze data, identify patterns, and make decisions based on that analysis. Unlike traditional programming, where rules are explicitly defined, in machine learning, systems "learn" from examples. This approach includes various methods, such as linear regression, decision trees, and support vector machines, allowing for the processing of structured data and building models for predictions.
