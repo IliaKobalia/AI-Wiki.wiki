@@ -21,8 +21,8 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
    - [Text generation: Large Language Models (LLM)](LLM)
      - [LLM Tuning](llm-tuning)
      - [LLM Hallucinations](LLM-Hallucinations)
-   - [Image Generation](Image-Generation)
-   - [Audio and Speech Generation](Audio-Generation)
+   - [Image Generation: Generative Adversarial Models (GAM)](Generative-Adversarial-Models)
+   - [Audio and Speech Generation: Generative Audio Models (GAM)](Generative-Audio-Models)
 
 ---
 
