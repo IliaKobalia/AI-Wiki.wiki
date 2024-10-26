@@ -3,7 +3,7 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
 
 ### Table of Contents
 1. [What is AI?](AI)
-2. [Levels of Artificial Intelligence: Narrow AI, AGI, and Super AI](Levels-of-AI)
+2. [Levels of AI: Narrow AI, AGI, and Super AI](Levels-of-AI)
 3. [How AI understands humanity (NLP)](NLP)
 4. [Word Vectorization and Word Embeddings](Word-vectorization)
 5. [Machine Learning and Deep Learning](ML-and-DL)
