@@ -21,6 +21,7 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
      - [LLM Tuning](llm-tuning)
      - [LLM Hallucinations](LLM-Hallucinations)
    - [[TBD] Image Generation: Generative Adversarial Models](Generative-Adversarial-Models)
+     - [[TBD] Computer Vision](Computer-vision)
    - [[TBD] Audio and Speech Generation: Generative Audio Models](Generative-Audio-Models)
 6. [[TBD] Computer Vision](Computer-vision)
 7. [[TBD] Audio Processing](Audio-Processing)
