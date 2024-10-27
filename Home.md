@@ -4,7 +4,7 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
 ### Table of Contents
 1. [What is AI?](AI)
 2. [Levels of AI: Narrow AI, AGI, and Super AI](Levels-of-AI)
-3. [How does AI understand tasks?](NLP)
+3. [How does AI understand humanity?](NLP)
    - [Word Vectorization](Word-vectorization)
    - [Word Embedding](Word-embedding)
 4. [How does AI learn during creation?](ML-and-DL)
