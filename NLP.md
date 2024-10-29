@@ -19,7 +19,7 @@ Artificial Intelligence (AI) understands humans through Natural Language Process
 
 4. **Text Processing and Generation**:
    - **Speech Recognition**: Programs convert spoken language into text, utilizing NLP techniques to understand audio input.
-   - **Text Generation**: Systems can create coherent text based on prompts, often leveraging large language models (LLMs) for context-aware responses. Explore more in the [LLM (Large Language Models)](LLM) section.
+   - **Text Generation**: Systems can create coherent text based on prompts, often leveraging [LLM (Large Language Models)](LLM) for context-aware responses.
 
 ## Examples of NLP Applications
 
