@@ -15,7 +15,7 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
        - [[TBD] Transformer Neural Network Architecture](Transformer)
        - [[TBD] RNN (Recurrent Neural Network) Architecture](RNN)
        - [[TBD] CNN (Convolutional Neural Network) Architecture](CNN)
-5. [[TBD] Generative AI Models](Generative-AI-Models)
+5. [Generative AI Models](Generative-AI-Models)
    - [Text generation: Large Language Models](LLM)
      - [LLM Tuning](llm-tuning)
      - [LLM Hallucinations](LLM-Hallucinations)
