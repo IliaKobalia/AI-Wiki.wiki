@@ -1,5 +1,3 @@
-# Levels of Artificial Intelligence: Narrow AI, AGI, and Super AI
-
 ## Narrow AI (Weak AI) - Current Level
 
 Narrow AI, also known as Weak AI, refers to artificial intelligence that is designed to perform specific, limited tasks. This is the most common type of AI in use today. Narrow AI lacks the ability to generalize or understand tasks beyond its specific scope. It cannot independently solve problems that have not been pre-programmed.
