@@ -9,4 +9,4 @@ Word vectorization is an important process in the field of artificial intelligen
 
 ## Conclusion
 
-Word vectorization lays the foundation for more advanced techniques like word embeddings, which consider the context and relationships between words.
+Word vectorization lays the foundation for more advanced techniques like [word embeddings](Word-embedding), which consider the context and relationships between words.
