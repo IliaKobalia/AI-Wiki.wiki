@@ -11,7 +11,7 @@ Artificial Intelligence (AI) understands humans through Natural Language Process
 
 2. **Text Analysis**:
    - **Syntactic Analysis**: Understanding the structure of sentences and the relationships between words.
-   - **Semantic Analysis**: Determining the meaning of words in context. Techniques like [Word Vectorization and Word Embeddings in AI](Word-vectorization) help capture relationships between words by converting them into numerical forms.
+   - **Semantic Analysis**: Determining the meaning of words in context. Techniques like [Word Vectorization](Word-vectorization) and [Word Embedding](Word-embedding) help capture relationships between words by converting them into numerical forms.
 
 3. **Models and Algorithms**:
    - **Machine Learning Models**: NLP relies on [machine learning models](ML-DL-and-Fundamental-models#1-ml-machine-learning) to perform tasks like sentiment analysis and intent recognition.
