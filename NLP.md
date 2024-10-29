@@ -15,7 +15,7 @@ Artificial Intelligence (AI) understands humans through Natural Language Process
 
 3. **Models and Algorithms**:
    - **Machine Learning Models**: NLP relies on [machine learning models](Machine-learning) to perform tasks like sentiment analysis and intent recognition.
-   - **Neural Networks**: These models learn patterns in data, making them effective for various NLP tasks. For more on this, refer to the [Neural Networks](Neural-networks) article.
+   - **[Neural Networks](Neural-networks)**: These models learn patterns in data, making them effective for various NLP tasks.
 
 4. **Text Processing and Generation**:
    - **Speech Recognition**: Programs convert spoken language into text, utilizing NLP techniques to understand audio input.
