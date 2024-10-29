@@ -7,7 +7,6 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
 3. [How does AI understand humanity?](NLP)
    - [Word Vectorization](Word-vectorization)
    - [Word Embedding](Word-embedding)
-   - [Vector DB](Vector-DB)
 4. [How does AI learn during creation?](ML-and-DL)
    - [Knowledgebase (Dataset)](Dataset)
    - [ML (Machine Learning)](Machine-learning)
