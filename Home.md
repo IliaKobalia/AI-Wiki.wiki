@@ -33,6 +33,6 @@ A curated selection of videos for in-depth exploration of AI-related topics.
 
 - **IBM “AI Fundamentals”**: [Watch here](https://www.youtube.com/playlist?list=PLOspHqNVtKADfxkuDuHduUkDExBpEt3DF)  
 - **IBM “How LLM works”**: [Watch here](https://www.youtube.com/playlist?list=PLOspHqNVtKAAsiohuZj1Bt4XpA3_bkS3c)
-
+- **MongoDB: "Vector search"**: [Watch here](https://www.youtube.com/watch?v=1ZIYVNvRVsY)
 
 ---
