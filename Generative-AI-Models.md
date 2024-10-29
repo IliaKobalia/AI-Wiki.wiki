@@ -1,5 +1,3 @@
-# Generative AI Models
-
 Generative AI models are a subset of artificial intelligence designed to create new content based on the patterns learned from existing data. Unlike discriminative models, which classify input data into predefined categories, generative models focus on understanding the underlying structure of the data to generate new instances that resemble the original data.
 
 ## How Generative AI Models Work
