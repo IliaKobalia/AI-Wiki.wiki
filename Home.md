@@ -35,4 +35,8 @@ A curated selection of videos for in-depth exploration of AI-related topics.
 - **IBM “How LLM works”**: [Watch here](https://www.youtube.com/playlist?list=PLOspHqNVtKAAsiohuZj1Bt4XpA3_bkS3c)
 - **MongoDB: "Vector search"**: [Watch here](https://www.youtube.com/watch?v=1ZIYVNvRVsY)
 
+
+### Articles
+- **IBM "Vector DB"**: [Read here](https://www.ibm.com/topics/vector-database)
+- **IBM "Vector search"**: [Read here](https://www.ibm.com/topics/vector-search)
 ---
