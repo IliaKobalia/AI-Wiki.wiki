@@ -1,5 +1,3 @@
-# Word Embeddings
-
 Word Embeddings are a way of representing words as dense vectors of fixed dimensions, where similar words have similar vectors. This is achieved by training models on large amounts of text, allowing for the consideration of the context of words and their semantic relationships.
 
 ## Methods for Obtaining Word Embeddings
