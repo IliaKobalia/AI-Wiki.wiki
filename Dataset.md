@@ -18,6 +18,7 @@ A dataset is a collection of data used for training machine learning (ML) and de
      - **Training Set**: For example, 70% of all data for training the model.
      - **Validation Set**: 15% of data used for model tuning.
      - **Test Set**: 15% of data for final model evaluation.
+   - Before breaking a dataset down into three sets it's important to shuffle it. Otherwise, the training dataset may end up losing some percent of data diversity. 
 
 5. **Data Format**:
    - **Example**: For images, you can use JPEG or PNG formats, while for tabular data, CSV is a common choice.
