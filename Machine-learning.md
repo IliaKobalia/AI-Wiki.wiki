@@ -16,6 +16,7 @@ Machine Learning (ML) is a subfield of artificial intelligence (AI) that focuses
 
 3. **Training**:
    - Training is the process of teaching the model using a dataset. During training, the model learns the relationships between the input features and the target outputs. The goal is to minimize the error in predictions.
+   - Some algorithms (for example k-NN) do not have a training phase. Such algorithms don’t build a general model during a training phase. Instead, they simply store the training data and defer computation until a query (or test) point is received.
 
 4. **Evaluation**:
    - After training, the model is evaluated using a separate dataset (validation or test set) to assess its performance. Common evaluation metrics include accuracy, precision, recall, and F1-score.
