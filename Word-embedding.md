@@ -25,20 +25,20 @@ Word Embeddings are a way of representing words as dense vectors of fixed dimens
 
   #### Detailed Example
   Suppose we have the following simplified vectors:
-  - **king**: \(\vec{k} = [1.0, 0.5, 0.8]\)
-  - **queen**: \(\vec{q} = [1.1, 0.6, 0.7]\)
-  - **man**: \(\vec{m} = [0.9, 0.5, 0.7]\)
-  - **woman**: \(\vec{w} = [1.0, 0.6, 0.6]\)
+  - **king**: \($`\vec{k}=\begin{bmatrix} 1.0 & 0.5 & 0.8 \end{bmatrix}`$\) 
+  - **queen**: \($`\vec{q}=\begin{bmatrix} 1.1 & 0.6 & 0.7 \end{bmatrix}`$\)
+  - **man**: \($`\vec{m}=\begin{bmatrix} 0.9 & 0.5 & 0.7 \end{bmatrix}`$\)
+  - **woman**: \($`\vec{w}=\begin{bmatrix} 1.0 & 0.6 & 0.6 \end{bmatrix}`$\)
 
   To find the analogy, we can calculate the difference between `king` and `man` and then add this difference to `woman`:
-  \[
-  \vec{k} - \vec{m} = [1.0, 0.5, 0.8] - [0.9, 0.5, 0.7] = [0.1, 0.0, 0.1]
-  \]
+
+  $`\vec{k} - \vec{m} = \begin{bmatrix} 1.0 & 0.5 & 0.8 \end{bmatrix} - \begin{bmatrix} 0.9 & 0.5 & 0.7 \end{bmatrix} = \begin{bmatrix} 0.1 & 0.0 & 0.1 \end{bmatrix}`$
+
   Adding this difference to the vector for `woman`:
-  \[
-  \vec{w} + (\vec{k} - \vec{m}) = [1.0, 0.6, 0.6] + [0.1, 0.0, 0.1] = [1.1, 0.6, 0.7] \approx \vec{q}
-  \]
-  This resulting vector \([1.1, 0.6, 0.7]\) matches the vector for `queen`, showing that the operation successfully represents the analogy.
+
+  $`\vec{w} + (\vec{k} - \vec{m}) = \begin{bmatrix} 1.0 & 0.6 & 0.6 \end{bmatrix} + \begin{bmatrix} 0.1 & 0.0 & 0.1 \end{bmatrix} = \begin{bmatrix} 1.1 & 0.6 & 0.7 \end{bmatrix} \approx \vec{q}`$
+
+  This resulting vector $`\begin{bmatrix} 1.1 & 0.6 & 0.7 \end{bmatrix}`$ matches the vector for `queen`, showing that the operation successfully represents the analogy.
 
 ### Clustering
 - **Words "dog", "cat", "bird", and "fish"**: These words may be located in close areas in vector space as they represent different types of pets.
