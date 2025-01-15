@@ -7,9 +7,11 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
      - [Basic cybersecurity concepts](basic-cybersecurity-concepts)
      - [Data protection principles: confidentiality, integrity, and availability](data-protection-principles)
      - [Web threats: phishing, DDoS, API attacks](web-threats)
-   - [Common web application vulnerabilities]
+   - Common web application vulnerabilities
      - [OWASP Top 10](OWASP-top-10)
-   - [HTTPS, SSL/TLS](https-ssl-tls)
+   - HTTPS, SSL/TLS
+    - [Importance of HTTPS for security](importance-of-HTTPS-for-security)
+    - [What SSL and TLS are, and how they protect data](what-SSL-and-TLS-are)
 2. Protecting Web Application Vulnerabilities
 3. API and Server-Side Protection
 4. Ethical Hacking and Web Penetration Testing
