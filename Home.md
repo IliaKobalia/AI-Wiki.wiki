@@ -2,25 +2,18 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
 
 
 ### Table of Contents
-1. [What is AI?](AI)
-2. [Levels of AI: Narrow AI, AGI, and Super AI](Levels-of-AI)
-3. [How does AI understand humanity?](NLP)
-   - [Word Vectorization](Word-vectorization)
-   - [Word Embedding](Word-embedding)
-4. [How does AI learn during creation?](ML-and-DL)
-   - [Knowledgebase (Dataset)](Dataset)
-   - [ML (Machine Learning)](Machine-learning)
-   - [DL (Deep Learning)](Deep-learning)
-     - [Neural Networks](Neural-networks)
-       - [[TBD] Transformer Neural Network Architecture](Transformer)
-       - [[TBD] RNN (Recurrent Neural Network) Architecture](RNN)
-       - [[TBD] CNN (Convolutional Neural Network) Architecture](CNN)
-5. [Generative AI Models](Generative-AI-Models)
-   - [Text generation: Large Language Models](LLM)
-     - [LLM Tuning](llm-tuning)
-     - [LLM Hallucinations](LLM-Hallucinations)
-   - [[TBD] Image Generation: Generative Adversarial Models](Generative-Adversarial-Models)
-   - [[TBD] Audio and Speech Generation: Generative Audio Models](Generative-Audio-Models)
+1. [Web Security Fundamentals]
+   - [Basics of web security]
+     - [Basic cybersecurity concepts](basic-cybersecurity-concepts)
+     - [Data protection principles: confidentiality, integrity, and availability](data-protection-principles)
+     - [Web threats: phishing, DDoS, API attacks](web-threats)
+   - [Common web application vulnerabilities]
+     - [OWASP Top 10](OWASP-top-10)
+   - [HTTPS, SSL/TLS](https-ssl-tls)
+2. [Protecting Web Application Vulnerabilities]
+3. [API and Server-Side Protection]
+4. [Ethical Hacking and Web Penetration Testing]
+5. [Certifications and Advanced Topics]
 ---
 
 ## Additional Materials
